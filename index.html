@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cario Katana - Premium 3D Handcrafted Swords</title>
+  <meta name="description" content="Immerse yourself in the art of the blade. Discover procedurally customized, high-performance 3D katanas forged with legendary precision.">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome & Font Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Background 3D Canvas -->
+  <div id="canvas-container"></div>
+
+  <!-- Scrollable UI Content Overlay -->
+  <main>
+    
+    <!-- Hero / Intro -->
+    <section id="hero">
+      <header>
+        <a href="#" class="logo">CARIO<span>KATANA</span></a>
+        <ul class="nav-links">
+          <li><a href="#craftsmanship">Craft</a></li>
+          <li><a href="#customizer">Forge</a></li>
+          <li><a href="#specs">Specs</a></li>
+        </ul>
+      </header>
+
+      <div class="hero-content">
+        <p class="hero-subtitle">Handcrafted Legacy</p>
+        <h1 class="hero-title">Forged in Shadow<span>Cario Katana</span></h1>
+      </div>
+
+      <div class="scroll-indicator">
+        <span>Scroll to Draw</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </div>
+    </section>
+
+    <!-- Master Craftsmanship -->
+    <section id="craftsmanship">
+      <p class="section-tag">The Art of the Forge</p>
+      <h2 class="section-title">Uncompromising Quality</h2>
+      
+      <div class="grid-cards">
+        <div class="glass-card">
+          <i class="fa-solid fa-fire card-icon"></i>
+          <h3 class="card-title">Tamahagane Steel</h3>
+          <p class="card-text">Forged using traditional iron sand smelted over three days in a clay tatara furnace, producing high-carbon steel of unmatched purity.</p>
+        </div>
+        <div class="glass-card">
+          <i class="fa-solid fa-layer-group card-icon"></i>
+          <h3 class="card-title">15x Folded Blade</h3>
+          <p class="card-text">Folded meticulously fifteen times to distribute carbon evenly, eliminating impurities and creating the beautiful grain pattern (hada).</p>
+        </div>
+        <div class="glass-card">
+          <i class="fa-solid fa-compass-drafting card-icon"></i>
+          <h3 class="card-title">Perfect Balance</h3>
+          <p class="card-text">Every katana is balanced precisely around the tsuba (handguard) to achieve rapid swing control, weight distribution, and handling comfort.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic 3D Customizer -->
+    <section id="customizer">
+      <div class="customizer-container">
+        <p class="section-tag">Interactive Customizer</p>
+        <h3 class="customizer-title">Forge Your Blade</h3>
+        <p class="customizer-desc">Select premium materials to construct your signature katana. Watch the blade adapt instantly in the forge.</p>
+        
+        <!-- Steel Option Group -->
+        <div class="customizer-group">
+          <span class="group-label">Blade Steel</span>
+          <div class="options-grid">
+            <button class="btn-option active" data-type="steel" data-value="damascus">Damascus</button>
+            <button class="btn-option" data-type="steel" data-value="crimson">Crimson</button>
+            <button class="btn-option" data-type="steel" data-value="cobalt">Cobalt</button>
+          </div>
+        </div>
+
+        <!-- Hilt Wrap Option Group -->
+        <div class="customizer-group" style="margin-top: 1rem;">
+          <span class="group-label">Hilt (Tsuka) Wrap</span>
+          <div class="options-grid">
+            <button class="btn-option active" data-type="wrap" data-value="black">Midnight</button>
+            <button class="btn-option" data-type="wrap" data-value="red">Samurai Red</button>
+            <button class="btn-option" data-type="wrap" data-value="gold" data-theme="gold">Imperial Gold</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Specifications -->
+    <section id="specs">
+      <div class="specs-wrapper">
+        <p class="section-tag">Anatomy & Geometry</p>
+        <h2 class="section-title">Sword Specs</h2>
+        
+        <div class="spec-list">
+          <div class="spec-item">
+            <div class="spec-num">01</div>
+            <div class="spec-details">
+              <h4>Blade (Nagasa)</h4>
+              <p>71 cm overall length, custom clay-tempered hamon edge line. Curved optimal cutting curvature (sori).</p>
+            </div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-num">02</div>
+            <div class="spec-details">
+              <h4>Handguard (Tsuba)</h4>
+              <p>Engraved burnished brass or matte iron disk with custom geometric cutouts for balance and hand protection.</p>
+            </div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-num">03</div>
+            <div class="spec-details">
+              <h4>Hilt (Tsuka) Wrap</h4>
+              <p>26 cm hardwood core overlaid with ray skin (samegawa) and tightly wrapped with premium silk cord (ito).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action / Footer -->
+    <section id="forge-cta">
+      <div class="cta-content">
+        <h2 class="cta-title">Own the Legend</h2>
+        <p class="cta-desc">Your custom Cario Katana is forged by master swordsmiths upon ordering. Free worldwide premium shipping, fully insured.</p>
+        <button class="btn-glow">
+          <span>Forge Your Sword</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <footer>
+        <a href="#" class="logo">CARIO<span>KATANA</span></a>
+        <p class="copyright">&copy; 2026 Cario Katana. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </footer>
+    </section>
+
+  </main>
+
+  <!-- Load Three.js and Core Application -->
+  <script type="module" src="katana.js"></script>
+
+</body>
+</html>
